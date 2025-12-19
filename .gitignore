@@ -1,0 +1,51 @@
+# ==========================
+# 🐍 Python / Backend Ignores
+# ==========================
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+
+# Local Environment Variables (SECRETS)
+.env
+backend/.env
+*.env
+
+# Database (Don't push your local test data)
+*.sqlite
+*.db
+backend/trip_database.db
+
+# ==========================
+# ⚛️ Node / Frontend Ignores
+# ==========================
+# Massive dependencies folder
+node_modules/
+frontend/node_modules/
+
+# Production build output
+build/
+dist/
+
+# Local Environment Variables
+frontend/.env
+frontend/.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================
+# 💻 System / IDE Ignores
+# ==========================
+# Mac system files
+.DS_Store
+
+# VS Code settings (optional, but recommended)
+.vscode/
+backend/.env

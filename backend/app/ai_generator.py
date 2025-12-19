@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 # 1. SETUP
 # load_dotenv() 
 # 👇 PASTE YOUR ACTUAL API KEY INSIDE THESE QUOTES
-KEY = "AIzaSyDsmMA_ZTkC-sn_UHg9ayksHxLuSc--WZY" 
+KEY = "AIzaSyD0sx3KAeuAz8oHaL0ULfszYVdO1iC6oKA" 
 
 genai.configure(api_key=KEY)
 
